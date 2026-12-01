@@ -1,0 +1,11 @@
+{
+  "name": "little-bright-minds-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Little Bright Minds LLC - Oklahoma City website",
+  "scripts": {
+    "dev": "node scripts/server.cjs",
+    "build": "node scripts/build.cjs",
+    "preview": "node scripts/server.cjs dist"
+  }
+}

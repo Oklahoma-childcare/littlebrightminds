@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 730" role="img" aria-labelledby="title desc">
+<title id="title">Original illustrated learning world</title><desc id="desc">Two smiling illustrated children, an open book, a rainbow, stars and playful shapes; this is conceptual artwork, not the actual center.</desc>
+<defs><clipPath id="window"><rect x="18" y="18" width="744" height="694" rx="72"/></clipPath></defs>
+<g clip-path="url(#window)"><rect width="780" height="730" fill="#dfe4ff"/>
+<circle cx="676" cy="110" r="134" fill="#f8c1a9"/><circle cx="82" cy="620" r="147" fill="#b4dcc5"/><path d="M0 480Q120 408 230 490T455 495T780 440V750H0Z" fill="#e7f1dc"/>
+<path d="M120 335Q230 40 455 240" fill="none" stroke="#fdca62" stroke-width="27" stroke-linecap="round"/><path d="M145 349Q244 94 442 260" fill="none" stroke="#f29178" stroke-width="25" stroke-linecap="round"/><path d="M173 355Q257 151 434 281" fill="none" stroke="#af9bdc" stroke-width="22" stroke-linecap="round"/>
+<g fill="#fffdf5"><ellipse cx="118" cy="196" rx="62" ry="27"/><circle cx="81" cy="184" r="31"/><circle cx="117" cy="170" r="42"/><circle cx="158" cy="185" r="31"/>
+<ellipse cx="570" cy="228" rx="72" ry="27"/><circle cx="530" cy="209" r="34"/><circle cx="570" cy="191" r="42"/><circle cx="615" cy="213" r="34"/></g>
+<g fill="#fdca62"><path d="M612 343l10 23 25 4-19 17 4 25-20-12-22 12 5-25-18-17 25-4z"/><path d="M268 93l7 15 16 2-12 12 3 16-14-8-14 8 3-16-12-12 16-2z"/></g>
+<g fill="#314e9b"><circle cx="690" cy="319" r="7"/><circle cx="172" cy="436" r="7"/><circle cx="528" cy="99" r="7"/></g>
+<!-- rug and book -->
+<ellipse cx="400" cy="637" rx="289" ry="50" fill="#c8c0dc" opacity=".66"/>
+<path d="M175 526Q270 496 398 557Q523 493 625 526L625 617Q494 582 398 634Q304 583 175 617Z" fill="#fffdf7" stroke="#294eb4" stroke-width="9" stroke-linejoin="round"/>
+<path d="M398 556v75" stroke="#294eb4" stroke-width="8"/><path d="M205 548q95-12 164 29M430 577q73-39 165-29M208 579q92-6 158 25M429 602q87-27 167-20" fill="none" stroke="#cfc3df" stroke-width="5" stroke-linecap="round"/>
+<!-- first child left -->
+<path d="M232 434Q223 458 241 490L222 540L302 540L284 492Q298 449 280 435Z" fill="#ed8c75"/>
+<path d="M245 532l-16 47M277 534l12 45" stroke="#2b3355" stroke-width="18" stroke-linecap="round"/><path d="M221 582h33M276 582h33" stroke="#294eb4" stroke-width="13" stroke-linecap="round"/>
+<path d="M244 458L199 509M281 456L329 501" stroke="#c77e5d" stroke-width="15" stroke-linecap="round"/>
+<ellipse cx="261" cy="377" rx="68" ry="75" fill="#eeb48c"/><path d="M191 378q-12-89 68-99 89 8 68 103-13-19-22-50-18 8-43-10-20 26-61 32z" fill="#302a46"/><circle cx="194" cy="372" r="20" fill="#302a46"/><circle cx="324" cy="375" r="18" fill="#302a46"/>
+<ellipse cx="242" cy="388" rx="5" ry="7" fill="#26263e"/><ellipse cx="284" cy="388" rx="5" ry="7" fill="#26263e"/><path d="M244 410q17 17 35 0" fill="none" stroke="#a65d51" stroke-width="5" stroke-linecap="round"/><ellipse cx="215" cy="401" rx="15" ry="8" fill="#f29f90" opacity=".7"/><ellipse cx="301" cy="401" rx="15" ry="8" fill="#f29f90" opacity=".7"/>
+<!-- second child right -->
+<path d="M481 450q-23 40-3 92h112q-14-51-2-90z" fill="#6eacc0"/>
+<path d="M501 536l-19 48M566 536l17 48" stroke="#384d73" stroke-width="18" stroke-linecap="round"/><path d="M466 586h38M564 587h37" stroke="#294eb4" stroke-width="12" stroke-linecap="round"/>
+<path d="M485 475l-48 44M579 476l50 44" stroke="#ae7554" stroke-width="16" stroke-linecap="round"/>
+<ellipse cx="535" cy="391" rx="67" ry="74" fill="#c68e6a"/>
+<g fill="#4b342d"><circle cx="481" cy="334" r="33"/><circle cx="516" cy="315" r="37"/><circle cx="552" cy="312" r="35"/><circle cx="588" cy="331" r="28"/><circle cx="476" cy="364" r="25"/><circle cx="593" cy="364" r="23"/></g>
+<ellipse cx="514" cy="400" rx="5" ry="7" fill="#26263e"/><ellipse cx="555" cy="400" rx="5" ry="7" fill="#26263e"/><path d="M513 423q19 16 39-1" fill="none" stroke="#744f47" stroke-width="5" stroke-linecap="round"/><circle cx="492" cy="414" r="10" fill="#d98f79" opacity=".7"/><circle cx="572" cy="414" r="10" fill="#d98f79" opacity=".7"/>
+<g fill="#2c7e66"><path d="M77 617q29-27 38-84 35 42 23 83z"/><path d="M662 615q36-22 32-76 40 43 18 83z"/></g>
+<g fill="#fdca62"><circle cx="118" cy="550" r="10"/><circle cx="700" cy="545" r="10"/></g>
+</g></svg>
